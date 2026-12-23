@@ -45,3 +45,13 @@ cp .env.template .env
 
 # Run
 pnpm dev
+```
+
+## Maintainer
+
+Maintained by [@tesquipt](https://github.com/tesquipt).  
+Feel free to open issues or PRs for improvements.
+
+## License
+
+MIT

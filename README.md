@@ -1,6 +1,6 @@
 # ChatGPT Next Web
 
-English / 简体中文 / 日本語
+[English](README.md) / [简体中文](README_CN.md) / [日本語](README_JA.md)
 
 One-click deploy a well-designed, cross-platform private ChatGPT web UI.
 
